@@ -29,7 +29,7 @@ count++;
 	public float getTotalWeight() {
 		float total = 0.0f;
 		for (int i = 0; i < count; i++) {
-			total += items[i].getweight();
+			total += items[i].getWeight();
 		}
 		return total;
 	}
